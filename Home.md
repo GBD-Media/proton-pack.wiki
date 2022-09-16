@@ -47,19 +47,19 @@ For this project you will need:
    <td>Cyclotron</td>
    <td>7</td>
    <td>8</td>
-   <td>UART</td>
+   <td></td>
    </tr>
    <tr>
    <td>GND</td>
    <td>9</td>
    <td>10</td>
-   <td>UART</td>
+   <td></td>
    </tr>
    <tr>
    <td>Cyclotron</td>
    <td>11</td>
    <td>12</td>
-   <td>Bonnet</td>
+   <td></td>
    </tr>
    <tr>
    <td>Fire button</td>
@@ -128,7 +128,7 @@ For this project you will need:
    <td>GND</td>
    </tr>
    <tr>
-   <td>Bonnet</td>
+   <td></td>
    <td>35</td>
    <td>36</td>
    <td>Power Cell</td>
@@ -143,7 +143,7 @@ For this project you will need:
    <td>GND</td>
    <td>39</td>
    <td>40</td>
-   <td>Bonnet</td>
+   <td></td>
    </tr>
    </tbody>
    </table>
