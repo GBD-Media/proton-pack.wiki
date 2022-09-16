@@ -11,7 +11,7 @@ For this project you will need:
 * 2 mini toggle switchs 
 * 1 battery pack 
 * Bit of wire. (I cut the ends off a couple of CAT5 cables. )
-* 2 [2 3D printed parts](https://www.thingiverse.com/thing:2839822) (not required but makes it easier and neater)
+* 2 [3D printed parts](https://www.thingiverse.com/thing:2839822) (not required but makes it easier and neater)
 * A proto board of some kind
 * Couple of USB cables 
 
