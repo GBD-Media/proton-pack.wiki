@@ -193,4 +193,4 @@ You should hear a sound when the script starts, letting you know it good to go. 
 
 ![IMG_20220911_190618009](https://user-images.githubusercontent.com/113648459/190862528-08bea5ce-839a-4ada-9bae-fde6eb6a79bb.jpg)
 
-If you have questions, I don't mind trying to help you out. You can join our Discord and look for Mr. E 
+If you have questions, I don't mind trying to help you out. You can join our [Discord](https://discord.gg/HPFkxg7) (Ghostbusters Discord) and look for Mr. E 
