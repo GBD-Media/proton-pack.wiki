@@ -1,4 +1,4 @@
-**# Welcome to the proton-pack wiki!**
+**## Welcome to the proton-pack wiki!**
 
 --> _This Fork is new and not 100% complete._  <--
 
@@ -7,7 +7,7 @@ This Wiki is designed for **BEGINNERS** but depending on what you come up with, 
 This entire project is estimated to cost less than $100.
 ***
 
-For this project you will need:
+## The parts:
 * Raspi Zero - $5 [Raspi-Zero W](https://www.adafruit.com/product/3400) or what I actually used is a [Raspi 3 B (2 Gig)](https://www.adafruit.com/product/4292)
 * 7 - blue LEDs
 * 4 - red LEDs
@@ -152,6 +152,13 @@ For this project you will need:
    </table>
 
 ***
+## Let's begin
+
+# Prerequisites
+Make sure you install the following:
+`sudo apt-get install pygame
+sudo apt-get install pip
+pip install transitions`
 
 So my goal for this project was to add new lights and sounds to the Spirit Halloween Proton-Pack for as little money as possible.
 I happen to have all this stuff lying around from previous projects of mine. Use what works best for you. You can substitute any of the above needed parts with something different. With that being said, let's get started!
