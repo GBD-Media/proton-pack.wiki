@@ -1,5 +1,7 @@
 **# Welcome to the proton-pack wiki!**
---> _This Fork is new and not yet complete._  <--
+
+--> _This Fork is new and not 100% complete._  <--
+
 Huge thanks to [Zhephree](https://github.com/zhephree/proton-pack) and [Joeyoravec](https://github.com/joeyoravec/proton-pack)!!
 This Wiki is designed for **BEGINNERS** but depending on what you come up with, or what you want to change, it can be as complicated as you want it to be. 
 This entire project is estimated to cost less than $100.
