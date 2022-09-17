@@ -71,7 +71,7 @@ This entire project is estimated to cost less than $100.
    <td>GND</td>
    </tr>
    <tr>
-   <td>Theme</td>
+   <td></td>
    <td>15</td>
    <td>16</td>
    <td>Power Switch</td>
